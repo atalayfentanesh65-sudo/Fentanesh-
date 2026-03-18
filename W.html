@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fentanesh Portfolio</title>
+<link rel="stylesheet" href="W.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <h1 id="welcome">Welcome to My Portfolio</h1>
+</header>
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <img src="Fa.jpg" alt="Fentanesh Atalay" class="about-img">
+    <p>
+ Hello! My name is FentaneshAtalay
+      I am a third-year Computer Science student at Injibara University
+      I am interested in programming and web development
+      Currently, I am learning HTML and CSS and practicing by creating simple websites
+      My goal is to become a skilled programmer in the future.
+    </p>
+  </div>
+  <div class="contact-info">
+    <p><i class="fa-solid fa-phone"></i> <a href="tel:+251969222218">+251 969222218</a></p>
+    <p><i class="fa-solid fa-envelope"></i> <a href="mailto:atufenta@gmail.com">atufenta@gmail.com</a></p>
+  </div>
+  <div class="social-icons">
+    <a href="https://t.me/Fenta123" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+    <a href="https://github.com/Fenta123" target="_blank"><i class="fa-brands fa-github"></i></a>
+    <a href="https://linkedin.com/in/Fenta123" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://facebook.com/Fenta123" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+  </div>
+</section>
+<section id="projects" class="section">
+  <h2>My Projects</h2>
+  <div class="projects-container">
+    <div class="project-box">
+      <a href="Cpp.html">
+        <h3>C++ Project</h3>
+        <p>Time Conversion System</p>
+      </a>
+    </div>
+    <div class="project-box">
+      <a href="Python.html">
+        <h3>Python Project</h3>
+        <p>Simple Calculator</p>
+      </a>
+    </div>
+    <div class="project-box">
+      <a href="OOP.html">
+        <h3>OOP Project</h3>
+        <p>Cafe Management System</p>
+      </a>
+    </div>
+    <div class="project-box">
+      <a href="java.html">
+        <h3>Java Project</h3>
+        <p>Cafe Management System</p>
+      </a>
+    </div>
+    <div class="project-box">
+      <a href="web.html">
+        <h3>Web Programming Project</h3>
+        <p>INU Students President Voting</p>
+      </a>
+    </div>
+  </div>
+</section>
+<section id="skills" class="section">
+  <h2>My Skills</h2>
+  <ol>
+    <li>C++ Programming</li>
+    <li>Python</li>
+    <li>Object Oriented Programming</li>
+    <li>Java Programming</li>
+    <li>HTML and CSS</li>
+    <li>SQL</li>
+  </ol>
+</section>
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+  <form>
+   <input type="Username" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button class="submit-btn">Send Message</button>
+  </form>
+</section>
+<footer>
+  <p>2018 E.C Fentanesh Atalay</p>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+const text = "Welcome to My Portfolio";
+let index = 0;
+let isDeleting = false;
+
+const element = document.getElementById("welcome");
+
+function typeEffect() {
+
+  if (!isDeleting) {
+    element.innerHTML = text.substring(0, index++);
+    if (index > text.length) {
+      isDeleting = true;
+      setTimeout(typeEffect, 1000);
+      return;
+    }
+  } else {
+    element.innerHTML = text.substring(0, index--);
+    if (index == 0) {
+      isDeleting = false;
+    }
+  }
+
+  setTimeout(typeEffect, 100);
+}
+
+typeEffect();
+
+});
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
+
